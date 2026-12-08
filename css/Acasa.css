@@ -1,0 +1,47 @@
+:root {
+  --culoare-principala: #7bbdff;
+  --culoare-accent: #6c78ff;
+  --culoare-fundal: #65d9dd;
+  --culoare-suprafata: #f2f2f2;
+  --culoare-text: #333333;
+  --culoare-text-secundar: #666666;
+  --culoare-chenar: #726bff;
+
+  --font-titluri: "Arial", sans-serif;
+  --font-text: "Verdana", sans-serif;
+
+  --spatiu: 1rem;
+  --raza: 12px;
+  --umbra: 0 4px 16px rgb(43 33 24 / 0.08);
+}
+body {
+  margin: 0;
+  font-family: georgia, serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgb(0, 89, 255);
+  background-color: rgb(178, 235, 244);
+}
+main {
+  max-width: 900px;
+  padding: 2rem;
+}
+h1,
+h2,
+h3 {
+  font-family: Arial, sans-serif;
+  color: rgb(25, 20, 44);
+  line-height: 1.2;
+  margin: 0 0 1rem 0;
+}
+h1 {
+  font-size: 2.5rem;
+  text-align: center;
+}
+h2 {
+  font-size: 1.75rem;
+  margin-top: 1rem;
+}
+h3 {
+  font-size: 1.25rem;
+}
