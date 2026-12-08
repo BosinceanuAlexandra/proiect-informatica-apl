@@ -1,7 +1,7 @@
 :root {
   --culoare-principala: #062b45;
   --culoare-accent: #10006b;
-  --culoare-fundal: #7affff;
+  --culoare-fundal: #8ffafa;
   --culoare-suprafata: #40defa;
   --culoare-text: #000000;
   --culoare-text-secundar: #000000;
@@ -114,8 +114,7 @@ nav a[aria-current="page"] {
   background-color: var(--culoare-accent);
   color: var(--culoare-text);
 }
-Informatică
-label {
+Informatică label {
   font-weight: 600;
 }
 input,
