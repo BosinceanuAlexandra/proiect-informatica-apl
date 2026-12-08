@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e4eaf2;
+}
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+h1 {
+  color: #6b2626;
+}
+/* grila care se adaptează singură */
+.pachete {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+/* fiecare pachet: card alb, coloană flex */
+.pachet {
+  background-color: #ffffff;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  position: relative; /* reper pentru eticheta Popular */
+}
+.pachet h2 {
+  margin-top: 0;
+  color: #6b3e26;
+}
+.pret {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0 0 12px;
+}
