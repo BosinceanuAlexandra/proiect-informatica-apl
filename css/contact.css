@@ -1,11 +1,11 @@
 :root {
-  --culoare-principala: #032242;
-  --culoare-accent: #6c78ff;
-  --culoare-fundal: #9bf7fa;
-  --culoare-suprafata: #ffffff;
-  --culoare-text: #2b2118;
-  --culoare-text-secundar: #6f6258;
-  --culoare-chenar: #e3d8cc;
+  --culoare-principala: #062b45;
+  --culoare-accent: #10006b;
+  --culoare-fundal: #7affff;
+  --culoare-suprafata: #40defa;
+  --culoare-text: #000000;
+  --culoare-text-secundar: #000000;
+  --culoare-chenar: #a9c9d0;
   --font-titluri: "Lora", Georgia, serif;
   --font-text: "Inter", Arial, sans-serif;
   --spatiu: 1rem;
